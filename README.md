@@ -5,11 +5,19 @@
 <table>
 <thead><tr><th>数据集名称</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>电力场景电杆及周边火灾烟雾火花检测数据集VOC+YOLO格式156张5类别</td><td><a href="https://mbd.pub/o/bread/YZaYk5dsZg==">下载</a></td></tr>
+<tr><td>电力场景电力设备漏油油污检测数据集VOC+YOLO格式4357张10类别</td><td><a href="https://mbd.pub/o/bread/YZaYl55tbQ==">下载</a></td></tr>
+<tr><td>电力场景输电线路电力设备及标识牌检测数据集VOC+YOLO格式1289张7类别</td><td><a href="https://mbd.pub/o/bread/YZaXlJlvZg==">下载</a></td></tr>
+<tr><td>电力场景输电塔上螺栓缺失检测数据集VOC+YOLO格式702张1类别</td><td><a href="https://mbd.pub/o/bread/YZaXlJhwaQ==">下载</a></td></tr>
+<tr><td>电力场景输电线路红外过热检测数据集VOC+YOLO格式2253张1类别</td><td><a href="https://mbd.pub/o/bread/YZaXlJZuZw==">下载</a></td></tr>
+<tr><td>电力场景工作人员抽烟检测数据集VOC+YOLO格式803张1类别</td><td><a href="https://mbd.pub/o/bread/YZaXk5dpag==">下载</a></td></tr>
+<tr><td>电力场景施工工人抽烟检测数据集VOC+YOLO格式199张4类别</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZwbQ==">下载</a></td></tr>
+<tr><td>电力场景电力施工人员抽烟检测数据集VOC+YOLO格式96张1类别</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZsZw==">下载</a></td></tr>
+<tr><td>电力场景输电线缆识别分割数据集labelme格式1331张1类别</td><td><a href="https://mbd.pub/o/bread/YZaXkpxvZg==">下载</a></td></tr>
 <tr><td>电力场景配电线路和电力设备绝缘防护缺陷检测数据集VOC+YOLO格式784张3类别</td><td><a href="https://mbd.pub/o/bread/YZaWm5xtaQ==">下载</a></td></tr>
 <tr><td>电力场景电力杆塔及电力线路附属设施识别分割数据集labelme格式3715张9类别</td><td><a href="https://mbd.pub/o/bread/YZaWmp5uZQ==">下载</a></td></tr>
 <tr><td>电力场景输电线路断股线缆异常缺陷检测数据集VOC+YOLO格式1703张1类别</td><td><a href="https://mbd.pub/o/bread/YZaWmplxZQ==">下载</a></td></tr>
 <tr><td>电力场景输电线导线散股检测数据集VOC+YOLO格式3890张1类别</td><td><a href="https://mbd.pub/o/bread/YZWZk5tuaA==">下载</a></td></tr>
-<tr><td>电力场景输电线路红外过热检测数据集VOC+YOLO格式2253张1类别</td><td><a href="https://download.csdn.net/download/FL1623863129/89666112">下载</a></td></tr>
 <tr><td>电力场景配电变压器检测数据集VOC+YOLO格式2994张1类别</td><td><a href="https://download.csdn.net/download/FL1623863129/89666062">下载</a></td></tr>
 <tr><td>电力场景输电线路螺栓销钉缺失检测数据集VOC+YOLO格式2504张4类别</td><td><a href="https://mbd.pub/o/bread/YZaWl59waQ==">下载</a></td></tr>
 <tr><td>风力发电机叶片损伤检测数据集VOC+YOLO格式5029张8类别</td><td><a href="https://download.csdn.net/download/FL1623863129/89665914">下载</a></td></tr>
